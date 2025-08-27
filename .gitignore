@@ -1,0 +1,35 @@
+# OS / Editor
+*.log
+.DS_Store
+Thumbs.db
+/.idea
+/.vscode
+/.fleet
+/.nova
+/.zed
+
+# PHP / Composer
+/vendor
+/auth.json
+/phpactor.json
+.phpunit.result.cache
+
+# Laravel Environment
+.env
+.env.*
+!.env.example
+
+# Laravel Storage (runtime)
+storage/*.key
+storage/logs/*
+storage/framework/*
+storage/pail
+/public/storage
+
+# Laravel Cache
+/bootstrap/cache/*.php
+
+# Homestead / Vagrant
+Homestead.json
+Homestead.yaml
+/.vagrant
